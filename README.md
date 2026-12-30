@@ -116,7 +116,7 @@ Footage, cadet photos, the database and trained models stay in the local `data` 
 
 ## Copyright and licence
 
-Developed by Mothe Navadeep Reddy and Pitta Shankumar.
+Developed by Mothe Navadeep Reddy, Pitta Shankumar and Komreddy Sai Shreya.
 
 The project-owned code is available under the [MIT License](LICENSE), based on the maintainers' authorization. Third-party software, models and assets retain their own terms; see [third-party notices](THIRD_PARTY_NOTICES.md). The SDD, MCEME and project logos remain the property of their respective owners; no trademark rights are granted.
 
